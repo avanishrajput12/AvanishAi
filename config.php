@@ -1,8 +1,8 @@
 <?php
-$host = "localhost";
-$user = "root";
-$pass = "";
-$db   = "chat_app";
+$host = getenv('MYSQLHOST');;
+$user = getenv('MYSQLUSER');
+$pass = getenv('MYSQLPASSWORD');
+$db   = getenv('MYSQL_DATABASE');
 
 $conn = new mysqli($host, $user, $pass, $db);
 
